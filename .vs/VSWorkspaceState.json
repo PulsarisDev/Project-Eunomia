@@ -1,7 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\src"
   ],
-  "SelectedNode": "\\testing.txt",
+  "SelectedNode": "\\src",
   "PreviewInSolutionExplorer": false
 }
