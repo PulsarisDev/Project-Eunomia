@@ -30,3 +30,12 @@
 *.exe
 *.out
 *.app
+
+# Visual Studio settings
+.vs/
+
+# Documents
+doc/
+
+# Output folder
+out/
