@@ -1,3 +1,0 @@
-[submodule "src/pkg/sqlite"]
-	path = src/pkg/sqlite
-	url = https://github.com/sqlite/sqlite
