@@ -21,8 +21,8 @@
 | 存储         | 杨濛&刘逸达 | ToDo事件的存储格式以及数据库实现（后端核心）                 | [SQLite](https://sqlite.org)            |
 | 操作系统交互 | 季宣儒      | 与Windows系统进行交互，包括推送通知、窗口震动、获取时间等细分模块 | Win32API                                |
 
-- 接口文档：CoreAPI.md
-- [GitHub Repo](https://github.com/handsomexdd1024/bupt-cpp-program-design/)
+- [文档](https://github.com/handsomexdd1024/bupt-cpp-program-design/wiki/)
+- [Repo](https://github.com/handsomexdd1024/bupt-cpp-program-design/)
 
 ### 目录结构
 
@@ -32,12 +32,11 @@
   - sqlite
 - resources: 图片等资源
 - winapi: api调用
-- CoreAPI.md: 核心接口文档
 - CMakeLists.txt: CMake 构建规则文档
 
 ### 代码规范
 
 - 类名：大驼峰（首字母大写），如`class Course`
 - 函数名：小驼峰（除首单词之外所有单词首字母大写），如`int addCourse()`
-- 变量名：下划线分隔，如`class course`
+- 变量名：下划线分隔，如`int time_today`
 
