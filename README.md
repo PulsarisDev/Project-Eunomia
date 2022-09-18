@@ -32,7 +32,6 @@
   - sqlite
 - resources: 图片等资源
 - winapi: api调用
-- CMakeLists.txt: CMake 构建规则文档
 
 ### 代码规范
 
