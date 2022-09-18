@@ -14,12 +14,12 @@
 
 ### 模块与分工
 
-| 模块         | 负责人      | 内容                                                         | 所需库                                  |
-| ------------ | ----------- | ------------------------------------------------------------ | --------------------------------------- |
-| UI           | 吴硕&杨超杰 | 用户界面与交互的设计与实现（主程序）                         | [Qt](https://www.qt.io)                 |
-| 网络         | 王怡然      | 连接至北邮服务器抓取课表                                     | [libcpr](https://github.com/libcpr/cpr) |
-| 存储         | 杨濛&刘逸达 | ToDo事件的存储格式以及数据库实现（后端核心）                 | [SQLite](https://sqlite.org)            |
-| 操作系统交互 | 季宣儒      | 与Windows系统进行交互，包括推送通知、窗口震动、获取时间等细分模块 | Win32API                                |
+| 模块     | 负责人    | 内容                                   | 所需库                                     |
+|--------|--------|--------------------------------------|-----------------------------------------|
+| UI     | 吴硕&杨超杰 | 用户界面与交互的设计与实现（主程序）                   | [Qt](https://www.qt.io)                 |
+| 网络     | 王怡然    | 连接至北邮服务器抓取课表                         | [libcpr](https://github.com/libcpr/cpr) |
+| 存储     | 杨濛&刘逸达 | ToDo事件的存储格式以及数据库实现（后端核心）             | [SQLite](https://sqlite.org)            |
+| 操作系统交互 | 季宣儒    | 与Windows系统进行交互，包括推送通知、窗口震动、获取时间等细分模块 | Win32API                                |
 
 - [文档](https://github.com/handsomexdd1024/bupt-cpp-program-design/wiki/)
 - [Repo](https://github.com/handsomexdd1024/bupt-cpp-program-design/)
@@ -28,8 +28,8 @@
 
 - core: 程序内核 
 - frontend: 前端代码
-- pkg: 外部依赖
-  - sqlite
+- include: 外部依赖的头文件
+- src: 外部依赖的实现代码
 - resources: 图片等资源
 - winapi: api调用
 

@@ -31,7 +31,9 @@
 *.out
 *.app
 
-# Visual Studio settings
+# Editor settings
+.vscode/
+.idea/
 .vs/
 
 # Documents
