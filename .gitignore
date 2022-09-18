@@ -39,3 +39,6 @@ doc/
 
 # Output folder
 out/
+
+# Makefile for GNU Make
+Makefile
