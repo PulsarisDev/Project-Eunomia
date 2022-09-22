@@ -43,4 +43,4 @@ doc/
 out/
 
 # Makefile for GNU Make
-Makefile
+# Makefile
