@@ -51,20 +51,22 @@ void MainWindow::hideWindow()
     void MainWindow::showWindow()
     {
         if (leftOrRight) {
-            QPropertyAnimation* animation = new QPropertyAnimation(this, "geometry");
-            animation->setStartValue(QRect(x(), y(), width(), height()));
-            if (ifHide == false)
+            if (ifHide == false){
+                QPropertyAnimation* animation = new QPropertyAnimation(this, "geometry");
+                animation->setStartValue(QRect(x(), y(), width(), height()));
                 animation->setEndValue(QRect(0, 0, width(), height()));
-            animation->setDuration(250);
-            animation->start();
+                animation->setDuration(250);
+                animation->start();
+            }
         }
         else {
+        if (ifHide == false) {
             QPropertyAnimation* animation = new QPropertyAnimation(this, "geometry");
             animation->setStartValue(QRect(x(), y(), width(), height()));
-            if (ifHide == false)
-                animation->setEndValue(QRect(MainScreen.screenWidth-width(), 0, width(), height()));
+            animation->setEndValue(QRect(MainScreen.screenWidth - width(), 0, width(), height()));
             animation->setDuration(250);
             animation->start();
+            }
         }
     }
 
