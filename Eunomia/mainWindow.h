@@ -11,13 +11,10 @@ class MainWindow :public QMainWindow
 public:
     MainWindow(QWidget* parent = nullptr);
     ~MainWindow();
-    /*bool isWindowInScreen(QPoint pos);*/
     void hideWindow();
     void showWindow();
 
 protected:
-    /*void mousePressEvent(QMouseEvent* event) override;*/
-    /*void mouseReleaseEvent(QMouseEvent* event) override;*/
     void mouseMoveEvent(QMouseEvent* event) override;
     void enterEvent(QEnterEvent* event) override;
     void leaveEvent(QEvent* event) override;
