@@ -1,0 +1,20 @@
+﻿  mainWindow.cpp
+C:\Users\apricot\source\repos\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x328 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x329 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x330 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x332 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x333 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x36 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x40 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x41 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x274 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x276 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x278 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x279 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\Eunomia\ui_mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  Eunomia.vcxproj -> C:\Users\apricot\source\repos\Eunomia\x64\Debug\Eunomia.exe
