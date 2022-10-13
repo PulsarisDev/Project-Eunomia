@@ -5,9 +5,7 @@ ScreenDetail::ScreenDetail()
 	//获取设备屏幕大小
 	QRect screenRect = QGuiApplication::primaryScreen()->geometry();
 
-	//获取设备像素比
-	double devicePixelRatio = QGuiApplication::primaryScreen()->devicePixelRatio();
-
+	//获取设备的宽和高
 	this->screenHeight = screenRect.height();
 	this->screenWidth = screenRect.width();
 }
