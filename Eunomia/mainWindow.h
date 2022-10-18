@@ -17,8 +17,12 @@ public:
     //从边缘处展示界面函数
     void showWindow();
 
-    QWidget* shadow = new QWidget;
+    //程序的主要控件放在background上
     QWidget* background = new QWidget;
+    
+    //边缘阴影widget
+    QWidget* shadow = new QWidget;
+    
 protected:
 
     //重载鼠标指针进入界面函数

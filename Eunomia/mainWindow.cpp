@@ -8,6 +8,7 @@ MainWindow::MainWindow(QWidget* parent)
     ui.setupUi(this, MainScreen);
     this->setAttribute(Qt::WA_TranslucentBackground);
 
+    //主界面背景
     background->setParent(this);
     background->resize(windowWidth, windowHeight);
     background->move(0, 0);
@@ -32,6 +33,7 @@ MainWindow::MainWindow(QWidget* parent)
     //默认追踪鼠标位置
     this->setMouseTracking(true);
 
+    //边缘阴影
     shadow->setParent(this);
     shadow->resize(shadowWidth, windowHeight);
     shadow->move(windowWidth, 0);
@@ -76,6 +78,8 @@ void MainWindow::hideWindow()
                 animation->setEndValue(QRect(0, 0, width(), height()));
                 animation->setDuration(250);
                 animation->start();
+
+                //修改边缘阴影位置
                 background->move(0, 0);
                 shadow->move(windowWidth, 0);
                 shadow->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
@@ -87,6 +91,8 @@ void MainWindow::hideWindow()
             animation->setEndValue(QRect(MainScreen.screenWidth - width(), 0, width(), height()));
             animation->setDuration(250);
             animation->start();
+
+            //修改边缘阴影位置
             background->move(shadowWidth, 0);
             shadow->move(0, 0);
             shadow->setStyleSheet("background-color:qlineargradient(x1:1 , y1:0 , x2:0 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
@@ -129,6 +135,8 @@ void MainWindow::hideWindow()
             animation->setEndValue(QRect((MainScreen.screenWidth - windowWidth), 0, width(), height()));
             animation->setDuration(250);
             animation->start();
+
+            //修改边缘阴影位置
             background->move(shadowWidth, 0);
             shadow->move(0, 0);
             shadow->setStyleSheet("background-color:qlineargradient(x1:1 , y1:0 , x2:0 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); "); 
@@ -143,6 +151,8 @@ void MainWindow::hideWindow()
             animation->setEndValue(QRect(0, 0, width(), height()));
             animation->setDuration(250);
             animation->start();
+
+            //修改边缘阴影位置
             background->move(0, 0);
             shadow->move(windowWidth, 0);
             shadow->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
