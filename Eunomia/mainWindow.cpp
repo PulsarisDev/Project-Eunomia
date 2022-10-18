@@ -11,10 +11,6 @@ MainWindow::MainWindow(QWidget* parent)
     background->setParent(this);
     background->resize(windowWidth, windowHeight);
     background->move(0, 0);
-    QGraphicsBlurEffect* blur = new QGraphicsBlurEffect();
-    blur->setBlurRadius(10);
-    blur->setBlurHints(QGraphicsBlurEffect::QualityHint);
-    background->setGraphicsEffect(blur);
     background->setStyleSheet("background:rgb(204,204,255)");   
 
     //按钮空间

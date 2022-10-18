@@ -24,7 +24,7 @@ public:
     {
 
         //设置窗口大小
-        MainWindowClass->resize(windowWidth, windowHeight);
+        MainWindowClass->resize(windowWidth+shadowWidth, windowHeight);
 
         retranslateUi(MainWindowClass);
         QMetaObject::connectSlotsByName(MainWindowClass);
