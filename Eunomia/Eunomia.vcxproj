@@ -92,10 +92,10 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="mainWindow.cpp" />
     <ClCompile Include="screen.cpp" />
+    <ClCompile Include="widgetAndButton.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="screen.h" />
-    <ClInclude Include="ui_mainWindow.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">

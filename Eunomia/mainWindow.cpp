@@ -1,45 +1,38 @@
 ﻿#include "mainWindow.h"
 
 MainWindow::MainWindow(QWidget* parent)
-    :QMainWindow(parent, Qt::FramelessWindowHint | Qt::WindowStaysOnTopHint)
+    :QMainWindow(parent, Qt::FramelessWindowHint| Qt::WindowStaysOnTopHint)
     , m_isLMousePress(false)
     , m_relativePos(0, 0)
 {
-    ui.setupUi(this, MainScreen);
-    this->setAttribute(Qt::WA_TranslucentBackground);
+    QMetaObject::connectSlotsByName(this);
 
-    //主界面背景
-    background->setParent(this);
-    background->resize(windowWidth, windowHeight);
-    background->move(0, 0);
-    background->setStyleSheet("background:rgb(204,204,255)");   
+    //设置窗口大小
+    setWindowOpacity(0.97);
+    this->resize(windowWidth + shadowWidth, windowHeight);
+    this->setAttribute(Qt::WA_TranslucentBackground);  
+    
+    setBackground(background);
+       
+    setShadow(shadow);
 
-    //按钮空间
-    QPushButton* changeLeftOrRighgt = new QPushButton;
-    changeLeftOrRighgt->setParent(background);
+    //上层Wdiget
+    QWidget* upperWidget = new QWidget(background);
+    setUpperWidget(upperWidget);
 
-    //按钮文字内容
-    changeLeftOrRighgt->setText(u8"那\n边\n去\n!");
+    //下层Wdiget
+    QWidget* underWidget = new QWidget(background);
+    setUnderWidget(underWidget);
 
-    //按钮大小
-    changeLeftOrRighgt->resize(30, 100);
+    QPushButton* changeLeftOrRight = new QPushButton(background);
+    setChangeLeftOrRight(changeLeftOrRight);
 
-    //按钮位置
-    changeLeftOrRighgt->move((width() / 2) - 15, (MainScreen.screenHeight / 2) - 50);
-
-    //按钮点击效果
-    QObject::connect(changeLeftOrRighgt, &QPushButton::clicked, this, &MainWindow::changeLF);
+    QPushButton* addEvent = new QPushButton(underWidget);
+    setAddEvent(addEvent);
 
     //默认追踪鼠标位置
     this->setMouseTracking(true);
-
-    //边缘阴影
-    shadow->setParent(this);
-    shadow->resize(shadowWidth, windowHeight);
-    shadow->move(windowWidth, 0);
-    shadow->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
 }
-
 
 MainWindow::~MainWindow()
 {}
@@ -69,6 +62,7 @@ void MainWindow::hideWindow()
     ifHide = true;
 }
 
+
     void MainWindow::showWindow()
     {
         //从左侧或右侧显示界面动画
@@ -78,12 +72,8 @@ void MainWindow::hideWindow()
                 animation->setEndValue(QRect(0, 0, width(), height()));
                 animation->setDuration(250);
                 animation->start();
-
-                //修改边缘阴影位置
-                background->move(0, 0);
-                shadow->move(windowWidth, 0);
-                shadow->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
                 setWindowOpacity(0.97);
+               
         }
         else {
             QPropertyAnimation* animation = new QPropertyAnimation(this, "geometry");
@@ -91,11 +81,6 @@ void MainWindow::hideWindow()
             animation->setEndValue(QRect(MainScreen.screenWidth - width(), 0, width(), height()));
             animation->setDuration(250);
             animation->start();
-
-            //修改边缘阴影位置
-            background->move(shadowWidth, 0);
-            shadow->move(0, 0);
-            shadow->setStyleSheet("background-color:qlineargradient(x1:1 , y1:0 , x2:0 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
             setWindowOpacity(0.97);
         }
 

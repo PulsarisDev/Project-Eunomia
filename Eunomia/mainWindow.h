@@ -1,7 +1,16 @@
 #ifndef __mainWindow_H__
 #define __mainWindow_H__
 
-#include "ui_mainWindow.h"
+#include <QtWidgets/QApplication>
+#include <QtWidgets/QMainWindow>
+#include <QtWidgets/QWidget>
+#include <Qpushbutton>
+#include <QWidget>
+#include <QMouseEvent>
+#include <QPropertyAnimation>
+#include <QApplication>
+#include <QObject>
+#include "screen.h"
 
 class MainWindow :public QMainWindow
 {
@@ -17,12 +26,8 @@ public:
     //从边缘处展示界面函数
     void showWindow();
 
-    //程序的主要控件放在background上
-    QWidget* background = new QWidget;
-    
-    //边缘阴影widget
-    QWidget* shadow = new QWidget;
-    
+    //获取屏幕数据
+    ScreenDetail MainScreen;
 protected:
 
     //重载鼠标指针进入界面函数
@@ -33,9 +38,26 @@ protected:
 
     //按钮点击函数
     void changeLF();
+
+    //程序的主要控件放在background上
+    QWidget* background = new QWidget(this);
+    void setShadow(QWidget* shadow);
+
+    //边缘阴影widget
+    QWidget* shadow = new QWidget(this);
+    void setBackground(QWidget* background);
+
+    void setUpperWidget(QWidget* upperWidget);
+   
+    void setUnderWidget(QWidget* underWidget);
+
+    void setChangeLeftOrRight(QPushButton* changeLeftOrRight);
+    
+    void setAddEvent(QPushButton* addEvent);
+
 private:
-    Ui::mainWindowClass ui;
     bool m_isLMousePress;
+
     QPoint m_relativePos;
 
     //界面是否隐藏
@@ -47,8 +69,5 @@ private:
     //是否需要延迟隐藏界面
     bool postPone=true;
 
-    //获取屏幕数据
-    ScreenDetail MainScreen;
 };
-
 #endif 
