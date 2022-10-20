@@ -1,5 +1,4 @@
 #pragma once
-#include "screen.h"
 #include <QtWidgets/QMainWindow>
 #include <QTime>
 

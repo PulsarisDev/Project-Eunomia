@@ -4,31 +4,48 @@
 void MainWindow::setShadow(QWidget* shadow) {
     //边缘阴影
     shadow->resize(shadowWidth,windowHeight);
-    shadow->move(windowWidth, 0);
-    shadow->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
+    shadow->setStyleSheet("background-color:qlineargradient(x1:1 , y1:0 , x2:0 , y2:0,stop:0 rgba(0, 0, 0, 0.5),stop : 0.33  rgba(0, 0, 0, 0.3),stop : 0.66  rgba(0, 0, 0, 0.1),stop : 1 rgba(0, 0, 0, 0.01)); ");
 }
 
 void MainWindow::setBackground(QWidget* background) {
     //主界面背景
     background->resize(windowWidth, windowHeight);
+    background->move(shadowWidth, 0);
     background->setStyleSheet("background:rgb(204,204,255)");}
 
 void MainWindow::setUpperWidget(QWidget* upperWidget) {
-    upperWidget->resize(windowWidth, 300);
+    upperWidget->resize(windowWidth, 100);
     upperWidget->setStyleSheet("background:pink");
 }
 
 void MainWindow::setClock(QWidget * clock) {
-    clock->resize(windowWidth, 300);
+    clock->resize(windowWidth, timerHeight+30+30);
     clock->move(0, 0);
-    clock->setStyleSheet("background:yellow");
-    CountdownTimer* timer = new CountdownTimer(QTime(0, 10, 0), clock);
+    clock->setStyleSheet("background:yellow");   
+}
 
+void MainWindow::setTimer(QWidget* timer) {
+    timer->resize(timerHeight, timerHeight);
+    timer->move((windowWidth-timerHeight)/2, 30);
+    timer->setStyleSheet("background:transparent");   
+    CountdownTimer* countdownTimer = new CountdownTimer(QTime(0, 10, 0), timer);
 }
 void MainWindow::setUnderWidget(QWidget* underWidget) {
-    underWidget->resize(windowWidth, windowHeight-300);
-    underWidget->move(0, 300);
-    underWidget->setStyleSheet("background:white");
+    underWidget->resize(windowWidth, windowHeight);
+    underWidget->move(0, 100);
+    underWidget->setStyleSheet("background:blue");
+}
+
+void MainWindow::setText(QWidget* text) {
+    text->resize(windowWidth, 100);
+    text->move(0, 0);
+    text->setStyleSheet("background:purple");
+}
+
+void MainWindow::setMission(QWidget* mission) {
+    mission->resize(windowWidth - 30, 30);;
+    mission->move(15, 45);
+    mission->setStyleSheet("background:yellow");
 }
 
 void MainWindow::setChangeLeftOrRight(QPushButton* changeLeftOrRight) {
@@ -41,16 +58,21 @@ void MainWindow::setChangeLeftOrRight(QPushButton* changeLeftOrRight) {
     //按钮位置
     changeLeftOrRight->move((width() / 2) - 15, (MainScreen.screenHeight / 2) - 50);
 
+    changeLeftOrRight->setStyleSheet("background:green");
+
     //按钮点击效果
     connect(changeLeftOrRight, &QPushButton::clicked, this, &MainWindow::changeLF);
 }
 
-void MainWindow::setAddEvent(QPushButton* addEvent) {
+void MainWindow::setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer, QWidget* mission) {
     //按钮大小
     addEvent->resize(windowWidth - 30, 30);
 
     //按钮位置
-    addEvent->move(15, windowHeight - 340);
+    addEvent->move(15, windowHeight - 45);
 
     addEvent->setStyleSheet("background:red");
+
+    //按钮点击效果
+    connect(addEvent, &QPushButton::clicked, this, [=]() {changeTtT(upperWidget, underWidget, clock, timer, mission); });
 }

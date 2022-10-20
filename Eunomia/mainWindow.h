@@ -1,6 +1,16 @@
 #ifndef __mainWindow_H__
 #define __mainWindow_H__
 
+//宏定义界面宽高
+//界面的高度为屏幕高度，界面的宽度为屏幕宽度的1/5
+//界面边缘阴影的宽度为12个像素点
+#define windowWidth (MainScreen.screenWidth / 4)
+#define windowHeight MainScreen.screenHeight
+#define shadowWidth 12
+#define timerHeight 180
+#define upperWidgetHeight 300
+#define underWidgetHeight (windowHeight-upperWidgetHeight)
+
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QWidget>
@@ -9,7 +19,10 @@
 #include <QWidget>
 #include <QMouseEvent>
 #include <QPropertyAnimation>
+#include <QSequentialAnimationGroup>
+#include <QParallelAnimationGroup>
 #include <QApplication>
+#include <QGraphicsOpacityEffect>
 #include <QObject>
 #include "screen.h"
 
@@ -37,9 +50,6 @@ protected:
     //重载鼠标指针离开界面函数
     void leaveEvent(QEvent* event) override;
 
-    //按钮点击函数
-    void changeLF();
-
     //程序的主要控件放在background上
     QWidget* background = new QWidget(this);
     void setShadow(QWidget* shadow);
@@ -54,9 +64,15 @@ protected:
 
     void setChangeLeftOrRight(QPushButton* changeLeftOrRight);
     
-    void setAddEvent(QPushButton* addEvent);
+    void setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget,QWidget* clock, QWidget* timer, QWidget* mission);
 
     void setClock(QWidget* clock);
+
+    void setTimer(QWidget* timer);
+
+    void setText(QWidget* text);
+
+    void setMission(QWidget* mission);
 
 private:
     bool m_isLMousePress;
@@ -64,13 +80,22 @@ private:
     QPoint m_relativePos;
 
     //界面是否隐藏
-    bool ifHide=false;
+    bool ifMainWindowHide=false;
+
+    bool ifMissionStart = true;
 
     //当前界面位于屏幕左侧（T）还是右侧（F）
-    bool leftOrRight=true;
+    bool leftOrRight=false;
 
     //是否需要延迟隐藏界面
     bool postPone=true;
+    private slots:
+        
+    //切换界面左右位置
+    void changeLF();
+
+    //切换文字和时钟
+    void changeTtT(QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer, QWidget* mission);
 
 };
 #endif 

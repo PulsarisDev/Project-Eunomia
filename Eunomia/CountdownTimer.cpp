@@ -1,6 +1,7 @@
 #include "CountdownTimer.h"
 #include <QPainter>
 #include <QPushButton>
+
 CountdownTimer::CountdownTimer(QTime time, QWidget* parent)
     : QWidget(parent), totalTime(time.addMSecs(600)), currentTime(time.addMSecs(600))
 {
@@ -36,8 +37,8 @@ void CountdownTimer::timerEvent(QTimerEvent* event) {
 
 void CountdownTimer::paintEvent(QPaintEvent* event) {
     //事先准备
-    QColor bgColor = QBrush(QPalette(this->palette()).base()).color(); //获取当前背景颜色
-    //QColor bgColor = "#FFF0F0F0";
+    //QColor bgColor = QBrush(QPalette(this->palette()).base()).color(); //获取当前背景颜色
+    QColor bgColor = "#FFF0F0F0";
     QPainter painter(this);
     painter.translate(widgetWidth / 2, widgetHeight / 2); //设置原点
     painter.setRenderHint(QPainter::Antialiasing, true);  //开启抗锯齿
