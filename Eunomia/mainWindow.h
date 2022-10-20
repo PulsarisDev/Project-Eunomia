@@ -4,6 +4,7 @@
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QWidget>
+#include <Qlabel>
 #include <Qpushbutton>
 #include <QWidget>
 #include <QMouseEvent>
@@ -54,6 +55,8 @@ protected:
     void setChangeLeftOrRight(QPushButton* changeLeftOrRight);
     
     void setAddEvent(QPushButton* addEvent);
+
+    void setClock(QWidget* clock);
 
 private:
     bool m_isLMousePress;

@@ -24,6 +24,9 @@ MainWindow::MainWindow(QWidget* parent)
     QWidget* underWidget = new QWidget(background);
     setUnderWidget(underWidget);
 
+    QWidget* clock = new QWidget(upperWidget);
+    setClock(clock);
+
     QPushButton* changeLeftOrRight = new QPushButton(background);
     setChangeLeftOrRight(changeLeftOrRight);
 

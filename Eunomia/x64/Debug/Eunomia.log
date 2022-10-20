@@ -1,144 +1,574 @@
-﻿  widgetAndButton.cpp
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1cc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1d3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1d4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1f8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1fb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1fd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1fe 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1ff 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x204 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x205 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x208 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x209 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x22e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x22f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x233 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x236 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x238 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x239 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x26e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x270 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x272 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x274 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x275 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x278 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x27f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x282 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x283 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x284 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2c3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2c5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2c7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2c9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x313 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x314 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x317 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x318 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x31b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x31c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x31d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x33f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x340 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x342 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x346 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x34c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x34d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x34e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x350 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x35b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3bb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3bc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3be 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3bf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x54c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x54d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x550 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x552 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x553 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x557 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x57a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x57b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x57e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x57f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x584 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x586 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x591 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x592 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x593 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x594 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x595 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x597 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x599 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x59e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x59f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x30 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x34 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x36 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x37 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x42 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x43 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x46 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x52 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x57 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x64 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x68 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x78 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x83 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x86 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x94 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x17e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x180 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x182 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x183 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x184 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x187 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+﻿  moc mainWindow.h
+  main.cpp
+  mainWindow.cpp
+  widgetAndButton.cpp
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1df 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1df 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1df 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x210 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x212 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x210 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x210 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x217 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x212 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x218 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x212 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x217 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x218 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x217 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x241 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x218 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x242 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x246 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x241 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x249 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x242 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x241 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x246 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x242 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x249 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x281 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x246 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x283 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x249 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x281 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x285 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x283 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x285 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x287 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x288 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x287 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x281 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x283 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x288 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x285 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x287 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x288 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x291 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x291 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x292 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x292 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x295 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x295 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x296 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x296 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x297 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x297 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x291 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2da 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x292 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2da 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x295 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x296 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x297 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2da 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ea 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ea 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2eb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2eb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ec 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ec 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x326 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x326 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x327 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x327 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ea 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2eb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x330 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ec 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x330 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x352 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x326 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x352 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x353 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x353 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x327 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x355 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x359 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x35f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x355 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x360 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x361 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x359 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x330 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x363 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x35f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x352 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x36e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x360 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x361 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x353 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x363 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x355 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x36e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x359 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x585 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x35f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x360 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x586 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x361 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x585 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x589 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x363 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x586 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x36e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x589 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x590 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x590 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x585 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x586 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x589 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x590 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ff 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x601 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ff 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x602 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x601 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x606 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x602 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x607 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x606 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x609 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x607 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x609 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ff 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x610 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x601 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x610 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x602 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x606 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x607 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x609 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x610 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x30 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x34 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x36 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x37 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x42 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x43 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x46 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x52 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x57 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x64 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x68 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x78 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x83 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x86 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x94 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x17e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x180 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x182 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x183 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x184 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x187 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 mainWindow.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x30 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x34 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x36 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x37 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x42 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x43 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x46 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x52 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x57 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x64 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x68 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x78 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x83 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x86 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x94 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x17e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x180 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x182 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x183 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x184 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x187 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 widgetAndButton.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x30 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x34 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x36 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x37 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x42 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x43 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x46 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x52 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x57 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x64 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x68 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x78 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x83 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x86 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x94 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x17e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x180 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x182 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x183 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x184 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x187 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。 (编译源文件 main.cpp)
+  moc_mainWindow.cpp
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1df 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x1e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x210 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x212 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x217 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x218 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x21d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x241 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x242 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x246 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x249 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x24c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x281 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x283 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x285 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x287 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x288 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x28f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x291 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x292 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x295 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x296 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x297 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2da 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2dd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2e7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ea 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2eb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x2ec 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x326 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x327 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x32f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x330 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x352 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x353 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x355 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x359 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x35f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x360 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x361 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x363 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x36e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3cf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x3d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x585 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x586 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x589 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x58c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x590 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5b8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5bf 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5c5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cb 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5cd 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d0 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x5ff 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x601 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x602 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x606 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x607 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x609 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x60d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\mainWindow.h(1,1): warning C4828: 文件包含在偏移 0x610 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x30 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x34 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x36 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x37 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x3b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x42 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x43 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x46 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x4e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x52 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x57 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x58 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x59 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x5f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x64 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x68 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x6d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x78 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x7f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x83 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x86 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x8e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x94 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x17e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x180 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x182 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x183 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x184 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x187 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
   Eunomia.vcxproj -> C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\x64\Debug\Eunomia.exe

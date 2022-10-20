@@ -17,6 +17,11 @@ void MainWindow::setUpperWidget(QWidget* upperWidget) {
     upperWidget->setStyleSheet("background:pink");
 }
 
+void MainWindow::setClock(QWidget * clock) {
+    clock->resize(windowWidth, 200);
+    clock->move(0, 100);
+    clock->setStyleSheet("background:yellow");
+}
 void MainWindow::setUnderWidget(QWidget* underWidget) {
     underWidget->resize(windowWidth, windowHeight-300);
     underWidget->move(0, 300);
