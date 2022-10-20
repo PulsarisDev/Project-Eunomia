@@ -1,2 +1,2 @@
 CONFIG += no_fixpath
-QT += widgets
+QT += core gui widgets

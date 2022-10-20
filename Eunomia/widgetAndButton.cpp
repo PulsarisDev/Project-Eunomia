@@ -1,4 +1,5 @@
 ﻿#include "mainWindow.h"
+#include "CountdownTimer.h"
 
 void MainWindow::setShadow(QWidget* shadow) {
     //边缘阴影
@@ -18,9 +19,11 @@ void MainWindow::setUpperWidget(QWidget* upperWidget) {
 }
 
 void MainWindow::setClock(QWidget * clock) {
-    clock->resize(windowWidth, 200);
-    clock->move(0, 100);
+    clock->resize(windowWidth, 300);
+    clock->move(0, 0);
     clock->setStyleSheet("background:yellow");
+    CountdownTimer* timer = new CountdownTimer(QTime(0, 10, 0), clock);
+
 }
 void MainWindow::setUnderWidget(QWidget* underWidget) {
     underWidget->resize(windowWidth, windowHeight-300);
