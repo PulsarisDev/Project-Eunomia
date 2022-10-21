@@ -1,9 +1,9 @@
-#ifndef __mainWindow_H__
+ï»¿#ifndef __mainWindow_H__
 #define __mainWindow_H__
 
-//ºê¶¨Òå½çÃæ¿í¸ß
-//½çÃæµÄ¸ß¶ÈÎªÆÁÄ»¸ß¶È£¬½çÃæµÄ¿í¶ÈÎªÆÁÄ»¿í¶ÈµÄ1/5
-//½çÃæ±ßÔµÒõÓ°µÄ¿í¶ÈÎª12¸öÏñËØµã
+//å®å®šä¹‰ç•Œé¢å®½é«˜
+//ç•Œé¢çš„é«˜åº¦ä¸ºå±å¹•é«˜åº¦ï¼Œç•Œé¢çš„å®½åº¦ä¸ºå±å¹•å®½åº¦çš„1/5
+//ç•Œé¢è¾¹ç¼˜é˜´å½±çš„å®½åº¦ä¸º12ä¸ªåƒç´ ç‚¹
 #define windowWidth (MainScreen.screenWidth / 4)
 #define windowHeight MainScreen.screenHeight
 #define shadowWidth 12
@@ -24,6 +24,8 @@
 #include <QApplication>
 #include <QGraphicsOpacityEffect>
 #include <QObject>
+#include <QFile>
+#include <QRandomGenerator>
 #include "screen.h"
 
 class MainWindow :public QMainWindow
@@ -31,30 +33,32 @@ class MainWindow :public QMainWindow
     Q_OBJECT
 
 public:
+
     MainWindow(QWidget* parent = nullptr);
     ~MainWindow();
 
-    //Ìù±ßÒş²Øº¯Êı
+    //è´´è¾¹éšè—å‡½æ•°
     void hideWindow();
 
-    //´Ó±ßÔµ´¦Õ¹Ê¾½çÃæº¯Êı
+    //ä»è¾¹ç¼˜å¤„å±•ç¤ºç•Œé¢å‡½æ•°
     void showWindow();
 
-    //»ñÈ¡ÆÁÄ»Êı¾İ
+    //è·å–å±å¹•æ•°æ®
     ScreenDetail MainScreen;
+
 protected:
 
-    //ÖØÔØÊó±êÖ¸Õë½øÈë½çÃæº¯Êı
+    //é‡è½½é¼ æ ‡æŒ‡é’ˆè¿›å…¥ç•Œé¢å‡½æ•°
     void enterEvent(QEnterEvent* event) override;
 
-    //ÖØÔØÊó±êÖ¸ÕëÀë¿ª½çÃæº¯Êı
+    //é‡è½½é¼ æ ‡æŒ‡é’ˆç¦»å¼€ç•Œé¢å‡½æ•°
     void leaveEvent(QEvent* event) override;
 
-    //³ÌĞòµÄÖ÷Òª¿Ø¼ş·ÅÔÚbackgroundÉÏ
+    //ç¨‹åºçš„ä¸»è¦æ§ä»¶æ”¾åœ¨backgroundä¸Š
     QWidget* background = new QWidget(this);
     void setShadow(QWidget* shadow);
 
-    //±ßÔµÒõÓ°widget
+    //è¾¹ç¼˜é˜´å½±widget
     QWidget* shadow = new QWidget(this);
     void setBackground(QWidget* background);
 
@@ -64,38 +68,54 @@ protected:
 
     void setChangeLeftOrRight(QPushButton* changeLeftOrRight);
     
-    void setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget,QWidget* clock, QWidget* timer, QWidget* mission);
+    void setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget,QWidget* clock, QWidget* timer, QWidget* text, QWidget* mission);
+
+    void setChangeText(QPushButton* changeText, QWidget* text,QLabel* textContent, QLabel* textAuthor);
 
     void setClock(QWidget* clock);
 
     void setTimer(QWidget* timer);
 
-    void setText(QWidget* text);
+    void setText(QWidget* text, QLabel* textContent, QLabel* textAuthor);
+    
+    void setTextContent(QLabel* textContent, QString Content);
+
+    void setTextAuthor(QLabel* textAuthor, QString author);
 
     void setMission(QWidget* mission);
+   
+
+    QString getContent();
+
+    QString getAuthor();
 
 private:
+
+    int slognTextNumber = -1;
+
     bool m_isLMousePress;
 
     QPoint m_relativePos;
 
-    //½çÃæÊÇ·ñÒş²Ø
+    //ç•Œé¢æ˜¯å¦éšè—
     bool ifMainWindowHide=false;
 
     bool ifMissionStart = true;
 
-    //µ±Ç°½çÃæÎ»ÓÚÆÁÄ»×ó²à£¨T£©»¹ÊÇÓÒ²à£¨F£©
+    //å½“å‰ç•Œé¢ä½äºå±å¹•å·¦ä¾§ï¼ˆTï¼‰è¿˜æ˜¯å³ä¾§ï¼ˆFï¼‰
     bool leftOrRight=false;
 
-    //ÊÇ·ñĞèÒªÑÓ³ÙÒş²Ø½çÃæ
+    //æ˜¯å¦éœ€è¦å»¶è¿Ÿéšè—ç•Œé¢
     bool postPone=true;
-    private slots:
+
+private slots:
         
-    //ÇĞ»»½çÃæ×óÓÒÎ»ÖÃ
+    //åˆ‡æ¢ç•Œé¢å·¦å³ä½ç½®
     void changeLF();
 
-    //ÇĞ»»ÎÄ×ÖºÍÊ±ÖÓ
-    void changeTtT(QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer, QWidget* mission);
+    //åˆ‡æ¢æ–‡å­—å’Œæ—¶é’Ÿ
+    void changeTtT(QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer,QWidget* text, QWidget* mission);
 
+    void changeSlognNumber(QWidget* text, QLabel* textContent, QLabel* textAuthor);
 };
 #endif 

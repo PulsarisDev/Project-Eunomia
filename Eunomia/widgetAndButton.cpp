@@ -36,10 +36,28 @@ void MainWindow::setUnderWidget(QWidget* underWidget) {
     underWidget->setStyleSheet("background:blue");
 }
 
-void MainWindow::setText(QWidget* text) {
+void MainWindow::setText(QWidget* text, QLabel* textContent, QLabel* textAuthor) {
     text->resize(windowWidth, 100);
     text->move(0, 0);
     text->setStyleSheet("background:purple");
+    setTextContent(textContent, getContent());    
+    setTextAuthor(textAuthor, getAuthor());
+}
+
+void MainWindow::setTextContent(QLabel* textContent, QString Content) {
+    textContent->resize(windowWidth-20, 40);
+    textContent->move(10, 10);
+    textContent->setWordWrap(true);
+    textContent->setFont(QFont("Microsoft YaHei"));
+    textContent->setText(Content);
+}
+
+void MainWindow::setTextAuthor(QLabel* textContent, QString author) {
+    textContent->resize(windowWidth - 20, 40);
+    textContent->move(10, 50);
+    textContent->setAlignment(Qt::AlignRight);
+    textContent->setFont(QFont("Microsoft YaHei"));
+    textContent->setText(author);
 }
 
 void MainWindow::setMission(QWidget* mission) {
@@ -50,7 +68,7 @@ void MainWindow::setMission(QWidget* mission) {
 
 void MainWindow::setChangeLeftOrRight(QPushButton* changeLeftOrRight) {
     //按钮文字内容
-    changeLeftOrRight->setText(u8"那\n边\n去\n!");
+    changeLeftOrRight->setText(QString(u8"那\n边\n去\n!"));
 
     //按钮大小
     changeLeftOrRight->resize(30, 100);
@@ -64,7 +82,7 @@ void MainWindow::setChangeLeftOrRight(QPushButton* changeLeftOrRight) {
     connect(changeLeftOrRight, &QPushButton::clicked, this, &MainWindow::changeLF);
 }
 
-void MainWindow::setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer, QWidget* mission) {
+void MainWindow::setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer,QWidget* text, QWidget* mission) {
     //按钮大小
     addEvent->resize(windowWidth - 30, 30);
 
@@ -74,5 +92,18 @@ void MainWindow::setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidge
     addEvent->setStyleSheet("background:red");
 
     //按钮点击效果
-    connect(addEvent, &QPushButton::clicked, this, [=]() {changeTtT(upperWidget, underWidget, clock, timer, mission); });
+    connect(addEvent, &QPushButton::clicked, this, [=]() {changeTtT(upperWidget, underWidget, clock, timer, text, mission); });
+}
+
+void MainWindow::setChangeText(QPushButton* changeText, QWidget* text, QLabel* textContent, QLabel* textAuthor) {
+    //按钮大小
+    changeText->resize(windowWidth , 100);
+
+    //按钮位置
+    changeText->move(0, 0);
+
+    changeText->setStyleSheet("background:transparent");
+
+    //按钮点击效果
+    connect(changeText, &QPushButton::clicked, this, [=]() {changeSlognNumber(text, textContent, textAuthor); });
 }

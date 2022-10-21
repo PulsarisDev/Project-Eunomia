@@ -32,8 +32,13 @@ MainWindow::MainWindow(QWidget* parent)
     QWidget* timer = new QWidget(clock);
     setTimer(timer);
 
-    /*QWidget* text = new QWidget(upperWidget);
-    setText(text);*/
+    QWidget* text = new QWidget(upperWidget);
+
+    QLabel* textContent = new QLabel(text);
+
+    QLabel* textAuthor = new QLabel(text);
+
+    changeSlognNumber(text,textContent,textAuthor);
 
     QWidget* mission = new QWidget(underWidget);
     setMission(mission);
@@ -42,7 +47,10 @@ MainWindow::MainWindow(QWidget* parent)
     setChangeLeftOrRight(changeLeftOrRight);
 
     QPushButton* addEvent = new QPushButton(background);
-    setAddEvent(addEvent,upperWidget,underWidget,clock,timer,mission);
+    setAddEvent(addEvent, upperWidget, underWidget, clock, timer, text, mission);
+
+    QPushButton* changeText = new QPushButton(text);
+    setChangeText(changeText, text,textContent, textAuthor);
 
     //默认追踪鼠标位置
     this->setMouseTracking(true);
@@ -161,41 +169,48 @@ void MainWindow::hideWindow()
         postPone = true;
     }
 
-    void MainWindow::changeTtT(QWidget* upperWidget,QWidget* underWidget,QWidget* clock, QWidget* timer, QWidget* mission) {
+    void MainWindow::changeTtT(QWidget* upperWidget,QWidget* underWidget,QWidget* clock, QWidget* timer, QWidget* text, QWidget* mission) {
         if (ifMissionStart) {
             QPropertyAnimation* animation1 = new QPropertyAnimation(mission, "geometry");
             animation1->setStartValue(QRect(15, 45, windowWidth - 30, 30));
             animation1->setEndValue(QRect(15, 0, windowWidth-30, 0));
             animation1->setDuration(100);
-            QPropertyAnimation* animation2 = new QPropertyAnimation(clock, "geometry");
-            animation2->setStartValue(QRect(15, 70, windowWidth - 30, 30));
-            animation2->setKeyValueAt(0.5,QRect(0, 0, windowWidth, 100));
-            animation2->setEndValue(QRect(0, 0, windowWidth, upperWidgetHeight));
+            QPropertyAnimation* animation2 = new QPropertyAnimation(text, "geometry");
+            animation2->setStartValue(QRect(0, 0, width(), height()));
+            animation2->setEndValue(QRect(0, 0, width(), 0));
             animation2->setDuration(200);
-            QPropertyAnimation* animation3 = new QPropertyAnimation(upperWidget, "geometry");
-            animation3->setStartValue(QRect(0, 0, windowWidth, 100));
-            animation3->setKeyValueAt(0.5, QRect(0, 0, windowWidth, 100));
+            QPropertyAnimation* animation3 = new QPropertyAnimation(clock, "geometry");
+            animation3->setStartValue(QRect(15, 70, windowWidth - 30, 30));
+            animation3->setKeyValueAt(0.5,QRect(0, 0, windowWidth, 100));
             animation3->setEndValue(QRect(0, 0, windowWidth, upperWidgetHeight));
             animation3->setDuration(200);
-            QPropertyAnimation* animation4 = new QPropertyAnimation(underWidget, "geometry");
-            animation4->setStartValue(QRect(0, 100, windowWidth,windowHeight-100));
-            animation4->setKeyValueAt(0.5, QRect(0, 100, windowWidth, windowHeight-100));
-            animation4->setEndValue(QRect(0, upperWidgetHeight, windowWidth, underWidgetHeight));
-            animation4->setDuration(200);
-            QPropertyAnimation* animation5 = new QPropertyAnimation(timer, "geometry");
-            animation5->setStartValue(QRect((windowWidth - timerHeight) / 2, -timerHeight,timerHeight,timerHeight));
-            animation5->setEndValue(QRect((windowWidth - timerHeight) / 2, 30,timerHeight,timerHeight));
-            animation5->setDuration(300);    
+            QPropertyAnimation* animation4 = new QPropertyAnimation(upperWidget, "geometry");
+            animation4->setStartValue(QRect(0, 0, windowWidth, 100));
+            animation4->setKeyValueAt(0.5, QRect(0, 0, windowWidth, 100));
+            animation4->setEndValue(QRect(0, 0, windowWidth, upperWidgetHeight));
+            animation4->setDuration(200);            
+            QPropertyAnimation* animation5 = new QPropertyAnimation(underWidget, "geometry");
+            animation5->setStartValue(QRect(0, 100, windowWidth,windowHeight-100));
+            animation5->setKeyValueAt(0.5, QRect(0, 100, windowWidth, windowHeight-100));
+            animation5->setEndValue(QRect(0, upperWidgetHeight, windowWidth, underWidgetHeight));
+            animation5->setDuration(200);
+            QPropertyAnimation* animation6 = new QPropertyAnimation(timer, "geometry");
+            animation6->setStartValue(QRect((windowWidth - timerHeight) / 2, -timerHeight,timerHeight,timerHeight));
+            animation6->setEndValue(QRect((windowWidth - timerHeight) / 2, 30,timerHeight,timerHeight));
+            animation6->setDuration(300);    
             QSequentialAnimationGroup* animationGroup1 = new QSequentialAnimationGroup(this);
             QParallelAnimationGroup* animationGroup2 = new QParallelAnimationGroup(this);
             QParallelAnimationGroup* animationGroup3 = new QParallelAnimationGroup(this);
-            animationGroup1->addAnimation(animation1);
+            QParallelAnimationGroup* animationGroup4 = new QParallelAnimationGroup(this);
+            animationGroup2->addAnimation(animation1);
             animationGroup2->addAnimation(animation2);
-            animationGroup2->addAnimation(animation3);
-            animationGroup2->addAnimation(animation4);
-            animationGroup1->addAnimation(animationGroup2);
+            animationGroup3->addAnimation(animation3);
+            animationGroup3->addAnimation(animation4);
             animationGroup3->addAnimation(animation5);
+            animationGroup4->addAnimation(animation6);
+            animationGroup1->addAnimation(animationGroup2);
             animationGroup1->addAnimation(animationGroup3);
+            animationGroup1->addAnimation(animationGroup4);
             animationGroup1->start();
             ifMissionStart = false;
         }
@@ -203,16 +218,89 @@ void MainWindow::hideWindow()
         {
             QPropertyAnimation* animation1 = new QPropertyAnimation(upperWidget, "geometry");
             animation1->setStartValue(QRect(0, 0, width(), height()));
-            animation1->setEndValue(QRect(0, 0, width(), upperWidgetHeight));
+            animation1->setEndValue(QRect(0, 0, width(), 100));
             animation1->setDuration(250);
-            QPropertyAnimation* animation2 = new QPropertyAnimation(underWidget, "geometry");
-            animation2->setStartValue(QRect(0, y(), width(), windowHeight));
-            animation2->setEndValue(QRect(0, upperWidgetHeight, width(), underWidgetHeight));
+            QPropertyAnimation* animation2 = new QPropertyAnimation(clock, "geometry");
+            animation2->setStartValue(QRect(0, 0, width(), upperWidgetHeight));
+            animation2->setEndValue(QRect(0, 0, width(), 0));
             animation2->setDuration(250);
-
-            animation1->start();
-            animation2->start();
-            /*animation3->start();*/
+            QPropertyAnimation* animation3 = new QPropertyAnimation(text, "geometry");
+            animation3->setStartValue(QRect(0, 0, width(), height()));
+            animation3->setEndValue(QRect(0, 0, width(), 100));
+            animation3->setDuration(250);
+            QPropertyAnimation* animation4 = new QPropertyAnimation(underWidget, "geometry");
+            animation4->setStartValue(QRect(0, upperWidgetHeight, width(), height()));
+            animation4->setEndValue(QRect(0, 100, windowWidth, windowHeight - 100));
+            animation4->setDuration(250);
+            QParallelAnimationGroup* animationGroup1 = new QParallelAnimationGroup(this);
+            animationGroup1->addAnimation(animation1);
+            animationGroup1->addAnimation(animation2);
+            animationGroup1->addAnimation(animation3);
+            animationGroup1->addAnimation(animation4);
+            animationGroup1->start();
             ifMissionStart = true;
         }
+    }
+
+    QString MainWindow::getContent(){
+        QString displayString;
+        QFile file("slogn.txt");
+        QTextStream in(&file);
+        if (!file.open(QIODevice::ReadOnly | QIODevice::Text))
+        {
+            displayString = "找不到从良的理由！";
+        }
+        else
+        {            
+            displayString.append(QString(u8"「"));
+            for (int i = 0; i < slognTextNumber*2-2; i++) {
+                in.readLine();
+            }
+            displayString.append(in.readLine());
+            displayString.append(QString(u8"」"));
+        }
+        file.close();
+        return displayString;
+    }
+
+    QString MainWindow::getAuthor() {
+        QString displayString;
+        QFile file("slogn.txt");
+        QTextStream in(&file);
+        if (!file.open(QIODevice::ReadOnly | QIODevice::Text))
+        {
+            displayString = "找不到从良的理由！";
+        }
+        else
+        {            
+            displayString.append(QString(u8"——"));
+            for (int i = 0; i <= slognTextNumber*2-2; i++) {
+                in.readLine();
+            }
+            displayString.append(in.readLine());
+        }
+        file.close();
+        return displayString;
+    }
+
+    void MainWindow::changeSlognNumber(QWidget* text, QLabel* textContent, QLabel* textAuthor) {
+        QFile file("slogn.txt");
+        QTextStream in(&file);
+        int lineNum = 0;
+        int pNum = slognTextNumber;
+        if (file.open(QIODevice::ReadOnly))
+        {
+            while (!file.atEnd())
+            {
+                QByteArray tmp = file.readLine();
+                lineNum++;
+            }
+            file.close();
+        }
+        while (pNum==slognTextNumber)
+        {
+            pNum = QRandomGenerator::global()->bounded(1,(lineNum / 2)+1);
+        }        
+        slognTextNumber = pNum;
+        setText(text,textContent,textAuthor);
     }
