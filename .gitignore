@@ -42,5 +42,5 @@ doc/
 # Output folder
 out/
 
-# Makefile for GNU Make
-# Makefile
+# Temp files
+Eunomia/x64
