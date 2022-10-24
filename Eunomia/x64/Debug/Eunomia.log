@@ -1,8 +1,0 @@
-﻿  mainWindow.cpp
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x99 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x9b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x9d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x9e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0x9f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\screen.h(1,1): warning C4828: 文件包含在偏移 0xa2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
-  Eunomia.vcxproj -> C:\Users\apricot\source\repos\bupt-cpp-program-design\Eunomia\x64\Debug\Eunomia.exe

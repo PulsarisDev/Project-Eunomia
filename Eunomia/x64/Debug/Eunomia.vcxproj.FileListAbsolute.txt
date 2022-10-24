@@ -1,3 +1,0 @@
-C:\Users\apricot\source\repos\Eunomia\x64\Debug\Eunomia.exe
-D:\VisualStudioRepos\cpp-program-design\Eunomia\x64\Debug\Eunomia.exe
-C:\Users\apricot\Source\Repos\bupt-cpp-program-design\Eunomia\x64\Debug\Eunomia.exe
