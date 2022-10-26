@@ -6,6 +6,8 @@
 //界面边缘阴影的宽度为12个像素点
 #define windowWidth (MainScreen.screenWidth / 4)
 #define windowHeight MainScreen.screenHeight
+#define menuWidth 800
+#define menuHeight 600
 #define shadowWidth 12
 #define timerHeight 180
 #define upperWidgetHeight 300
@@ -60,30 +62,42 @@ protected:
 
     //边缘阴影widget
     QWidget* shadow = new QWidget(this);
+
+    QWidget* menuWindow = new QWidget();
+
     void setBackground(QWidget* background);
 
     void setUpperWidget(QWidget* upperWidget);
-   
+
     void setUnderWidget(QWidget* underWidget);
 
     void setChangeLeftOrRight(QPushButton* changeLeftOrRight);
-    
-    void setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget,QWidget* clock, QWidget* timer, QWidget* text, QWidget* mission);
 
-    void setChangeText(QPushButton* changeText, QWidget* text,QLabel* textContent, QLabel* textAuthor);
+    void setAddEvent(QPushButton* addEvent, QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer, QWidget* text, QWidget* mission);
+
+    void setChangeText(QPushButton* changeText, QWidget* text, QLabel* textContent, QLabel* textAuthor);
+
+    void setOpenWindow(QPushButton* openWindow);
+
+    void setCloseWindow(QPushButton* closeWindow);
 
     void setClock(QWidget* clock);
 
     void setTimer(QWidget* timer);
 
     void setText(QWidget* text, QLabel* textContent, QLabel* textAuthor);
-    
+
     void setTextContent(QLabel* textContent, QString Content);
 
     void setTextAuthor(QLabel* textAuthor, QString author);
 
     void setMission(QWidget* mission);
-   
+
+    void openMenuWindow();
+
+    void closeMenuWindow();
+
+    void setMenuWidget();
 
     QString getContent();
 
@@ -98,23 +112,23 @@ private:
     QPoint m_relativePos;
 
     //界面是否隐藏
-    bool ifMainWindowHide=false;
+    bool ifMainWindowHide = false;
 
     bool ifMissionStart = true;
 
     //当前界面位于屏幕左侧（T）还是右侧（F）
-    bool leftOrRight=false;
+    bool leftOrRight = false;
 
     //是否需要延迟隐藏界面
-    bool postPone=true;
+    bool postPone = true;
 
 private slots:
-        
+
     //切换界面左右位置
     void changeLF();
 
     //切换文字和时钟
-    void changeTtT(QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer,QWidget* text, QWidget* mission);
+    void changeTtT(QWidget* upperWidget, QWidget* underWidget, QWidget* clock, QWidget* timer, QWidget* text, QWidget* mission);
 
     void changeSlognNumber(QWidget* text, QLabel* textContent, QLabel* textAuthor);
 };
