@@ -31,16 +31,15 @@
 *.out
 *.app
 
-# Editor settings
-.vscode/
-.idea/
+# Visual Studio related
 .vs/
+*.user
+
+# Output folder
+x64/
+*/x64/
 
 # Documents
 doc/
-
-# Output folder
-out/
-
-# Temp files
-Eunomia/x64/
+logo/
+*.psd

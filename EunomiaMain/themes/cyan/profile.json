@@ -1,0 +1,15 @@
+{
+  "profile_version": "1.0",
+  "event_colors": {
+    "level_1": "#2C79B7",
+    "level_2": "#1397C3",
+    "level_3": "#3AB3C7",
+    "level_4": "#6CCCC8",
+    "level_5": "#A0E4CB"
+  },
+  "light": {
+    "primary": "#00B3E6",
+    "secondary": "#3AB3C7",
+    "tint": "#DEF2EC"
+  }
+}

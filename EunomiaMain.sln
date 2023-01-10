@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32901.215
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "EunomiaMain", "EunomiaMain\EunomiaMain.vcxproj", "{CCEA8245-5CAF-44EC-A55A-9AC3694B0CC7}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CountdownTimer", "CountdownTimer\CountdownTimer.vcxproj", "{62764127-5687-4292-8402-BB9CDF416412}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "EunomiaUtils", "EunomiaUtils\EunomiaUtils.vcxproj", "{361917C9-6C31-4D8A-AA06-4EB8E9CE1E32}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Window", "Window\Window.vcxproj", "{ED724C68-8DFC-45BF-B184-949383C81809}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CCEA8245-5CAF-44EC-A55A-9AC3694B0CC7}.Debug|x64.ActiveCfg = Debug|x64
+		{CCEA8245-5CAF-44EC-A55A-9AC3694B0CC7}.Debug|x64.Build.0 = Debug|x64
+		{CCEA8245-5CAF-44EC-A55A-9AC3694B0CC7}.Release|x64.ActiveCfg = Release|x64
+		{CCEA8245-5CAF-44EC-A55A-9AC3694B0CC7}.Release|x64.Build.0 = Release|x64
+		{62764127-5687-4292-8402-BB9CDF416412}.Debug|x64.ActiveCfg = Debug|x64
+		{62764127-5687-4292-8402-BB9CDF416412}.Debug|x64.Build.0 = Debug|x64
+		{62764127-5687-4292-8402-BB9CDF416412}.Release|x64.ActiveCfg = Release|x64
+		{62764127-5687-4292-8402-BB9CDF416412}.Release|x64.Build.0 = Release|x64
+		{361917C9-6C31-4D8A-AA06-4EB8E9CE1E32}.Debug|x64.ActiveCfg = Debug|x64
+		{361917C9-6C31-4D8A-AA06-4EB8E9CE1E32}.Debug|x64.Build.0 = Debug|x64
+		{361917C9-6C31-4D8A-AA06-4EB8E9CE1E32}.Release|x64.ActiveCfg = Release|x64
+		{361917C9-6C31-4D8A-AA06-4EB8E9CE1E32}.Release|x64.Build.0 = Release|x64
+		{ED724C68-8DFC-45BF-B184-949383C81809}.Debug|x64.ActiveCfg = Debug|x64
+		{ED724C68-8DFC-45BF-B184-949383C81809}.Debug|x64.Build.0 = Debug|x64
+		{ED724C68-8DFC-45BF-B184-949383C81809}.Release|x64.ActiveCfg = Release|x64
+		{ED724C68-8DFC-45BF-B184-949383C81809}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1CB6921-8187-4356-BB53-3AF204F71E0F}
+	EndGlobalSection
+EndGlobal
