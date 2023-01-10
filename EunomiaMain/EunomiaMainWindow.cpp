@@ -1,4 +1,4 @@
-#include "../EunomiaMain/EunomiaMainWindow.h"
+﻿#include "../EunomiaMain/EunomiaMainWindow.h"
 #include "../EunomiaMain/EunomiaFrames.h"
 #include "../EunomiaMain/DeskPet.h"
 
@@ -31,6 +31,7 @@ EunomiaMainWindow::EunomiaMainWindow(QWidget *parent)
         petAndEdge->chatBox->speak(event.getName(), temp);
         qDebug() << event.getName() << temp;
         });
+    petAndEdge->chatBox->speak(QString("本次开机用时不知道，超过了全球101%的用户"), Qt::white, false);
 }
 
 EunomiaMainWindow::~EunomiaMainWindow()

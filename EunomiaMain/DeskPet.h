@@ -22,7 +22,7 @@ class Chat :public QWidget
 public:
     QString ABCD;
     QColor COLOR;
-    Chat(QFrame* parent, QString abcd, QColor color = Qt::white);
+    Chat(QFrame* parent, QString abcd, QColor color = Qt::white, bool workOrPersonal = true);
     ~Chat();
     void paintEvent(QPaintEvent* event);
 };
@@ -37,7 +37,7 @@ public:
     ~ChatBox();
     void silence();
 public slots:
-    void speak(QString abcd, QColor color = Qt::white);
+    void speak(QString abcd, QColor color = Qt::white, bool workOrPersonal = true);
 };
 
 class DeskPet : public QFrame

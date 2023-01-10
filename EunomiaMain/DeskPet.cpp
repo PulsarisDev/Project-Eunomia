@@ -19,9 +19,10 @@ ChatBox::ChatBox(QFrame* parent) {
 
 ChatBox::~ChatBox() {};
 
-void ChatBox::speak(QString abcd, QColor color)
+void ChatBox::speak(QString abcd, QColor color, bool workOrPersonal)
 {
-    chat = new Chat(this, abcd, color);
+    chat = new Chat(this, abcd, color, workOrPersonal);
+    chat->show();
     QTimer* pTimer = new QTimer(this);
     pTimer->setSingleShot(true);
     pTimer->start(5000);
@@ -32,13 +33,18 @@ void ChatBox::silence() {
     delete chat;
 }
 
-Chat::Chat(QFrame* parent, QString abcd, QColor color) {
+Chat::Chat(QFrame* parent, QString abcd, QColor color, bool workOrPersonal) {
     this->setParent(parent);
     this->resize(parent->width(), parent->height());
     this->move(QPoint(0, 0));
-    ABCD = QString("下一个任务:\n「");
-    ABCD.append(abcd);
-    ABCD.append("」\n马上就要开始啦!\n请做好准备吧！");
+    if (workOrPersonal==true) {
+        ABCD = QString("下一个任务:\n「");
+        ABCD.append(abcd);
+        ABCD.append("」\n马上就要开始啦!\n请做好准备吧！");
+    }
+    else {
+        ABCD = abcd;
+    }
     COLOR = color;
 }
 
@@ -53,7 +59,7 @@ void Chat::paintEvent(QPaintEvent*)
     painter.setBrush(brush);
     painter.setPen(pen);
     QRectF rect(10, 10, this->width() - 20, this->height() - 60);
-    QRectF rectT(20, 20, this->width() - 40, this->height() - 90);
+    QRectF rectT(20, 20, this->width() - 30, this->height() - 80);
     painter.drawRoundedRect(rect, 20, 20);
     QPointF points[3];
     QLine line;
@@ -77,8 +83,8 @@ void Chat::paintEvent(QPaintEvent*)
     painter.setPen(pen);
     QFont font;
     font.setFamily("Microsoft YaHei");
-    font.setPointSize(16);
-    font.setLetterSpacing(QFont::AbsoluteSpacing, 3);
+    font.setPointSize(10);
+    font.setLetterSpacing(QFont::AbsoluteSpacing, 2);
     painter.setFont(font);
     painter.drawText(rectT, Qt::TextWordWrap, ABCD);
 }
