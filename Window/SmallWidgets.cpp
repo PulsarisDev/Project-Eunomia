@@ -105,7 +105,7 @@ EventButton::EventButton(QWidget* parent, Event e, QTime begin, QTime end) {
         });
 }
 //展示一周内的所有事件
-QList<EventButton*> EventButton::show_events(QWidget* parent, QList<Event> events) {
+QList<EventButton*> EventButton::show_events(QWidget* parent, QList<Event> events, QDate firstDayOfWeek) {
     QStringList daysOfWeek;
     QList<EventButton*> eventButtons;
     EventButton* btn;
@@ -130,18 +130,29 @@ QList<EventButton*> EventButton::show_events(QWidget* parent, QList<Event> event
         else {
             for (int i = 0; i < 7; i++) {
                 if (QString::compare(e.getBeginTime().toString("ddd"), daysOfWeek[i])) continue;
+                if (i == 6) {
+                    if (e.getEndTime().date().daysTo(firstDayOfWeek) == 0) {
+                        btn = new EventButton(parent, e, QTime(0, 0, 0), endTime);
+                        btn->move(parent->width() / 8 * 1, 0);
+                        eventButtons.append(btn);
+                    }
+                    else {
+                        btn = new EventButton(parent, e, beginTime, QTime(23, 59, 59));
+                        btn->move(parent->width() / 8 * 7,
+                            parent->height() * beginTime.toString("hh").toInt() / 24 +
+                            parent->height() * beginTime.toString("mm").toInt() / 60 / 24);
+                        eventButtons.append(btn);
+                    }
+                }
+                //为事件前一天的部分创建按钮
                 btn = new EventButton(parent, e, beginTime, QTime(23, 59, 59));
                 btn->move(parent->width() / 8 * (i + 1),
                     parent->height() * beginTime.toString("hh").toInt() / 24 +
                     parent->height() * beginTime.toString("mm").toInt() / 60 / 24);
                 eventButtons.append(btn);
-                for (int n = 0; n < durationDays - 1; n++) {
-                    btn = new EventButton(parent, e, QTime(0, 0, 0), QTime(23, 59, 59));
-                    btn->move(parent->width() / 8 * (i + n + 2), 0);
-                    eventButtons.append(btn);
-                }
+                //为事件后一天的部分创建按钮
                 btn = new EventButton(parent, e, QTime(0, 0, 0), endTime);
-                btn->move(parent->width() / 8 * (i + durationDays + 1), 0);
+                btn->move(parent->width() / 8 * (i + 2), 0);
                 eventButtons.append(btn);
                 break;
             }
@@ -149,6 +160,7 @@ QList<EventButton*> EventButton::show_events(QWidget* parent, QList<Event> event
     }
     return eventButtons;
 }
+
 //年份显示部件
 YearBox::YearBox(QWidget* parent) {
     setParent(parent);

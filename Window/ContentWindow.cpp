@@ -36,9 +36,13 @@ ContentWindow::ContentWindow(QWidget* parent, int id)
         if (!QString::compare(QDate::currentDate().toString("ddd"), daysOfWeek[-i]))
             firstDayOfWeek = QDate::currentDate().addDays(i);
     title->firstDayOfWeek = firstDayOfWeek;
-    if (handle.connect(QString("../EunomiaMain/events.db"))) {
+    if (handle.connect(QString("events.db"))) {
+        QList<Event> priorEvents = handle.readEventsOfDay(firstDayOfWeek.addDays(-1));
         eventsOfWeek = handle.readEventsOfWeek(QDate::currentDate());
-        eventButtons = EventButton::show_events(eventTable, eventsOfWeek);
+        for (int i = 0; i < priorEvents.size(); i++)
+            if (priorEvents[i].getEndTime().date().daysTo(firstDayOfWeek) == 0)
+                eventsOfWeek.append(priorEvents[i]);
+        eventButtons = EventButton::show_events(eventTable, eventsOfWeek, firstDayOfWeek);
         handle.disconnect();
     }
     else qDebug() << "连接数据库失败！";
@@ -191,9 +195,13 @@ void ContentWindow::update_events(QDate date) {
     eventsOfWeek.clear();
     for (EventButton* i : eventButtons) delete i;
     eventButtons.clear();
-    if (handle.connect(QString("../EunomiaMain/events.db"))) {
+    if (handle.connect(QString("events.db"))) {
         eventsOfWeek = handle.readEventsOfWeek(date);
-        eventButtons = EventButton::show_events(eventTable, eventsOfWeek);
+        QList<Event> priorEvents = handle.readEventsOfDay(date.addDays(-1));
+        for (int i = 0; i < priorEvents.size(); i++)
+            if (priorEvents[i].getEndTime().date().daysTo(firstDayOfWeek) == 0)
+                eventsOfWeek.append(priorEvents[i]);
+        eventButtons = EventButton::show_events(eventTable, eventsOfWeek, date);
         for (EventButton* i : eventButtons) i->show();
         //将周视图与编辑模块连接
         for (EventButton* i : eventButtons) {

@@ -36,7 +36,7 @@ public:
     Event event; //保存事件用于传送给编辑窗口
     //构造函数
     explicit EventButton(QWidget* parent, Event e, QTime begin, QTime end);
-    static QList<EventButton*> show_events(QWidget* parent, QList<Event> events);   //展示一周内的所有事件
+    static QList<EventButton*> EventButton::show_events(QWidget* parent, QList<Event> events, QDate firstDayOfWeek);   //展示一周内的所有事件
 signals:
     void this_event(Event event);
 private:
