@@ -13,15 +13,15 @@ Edge::~Edge() {}
 
 ChatBox::ChatBox(QFrame* parent) {
     this->setParent(parent);
-    this->resize(this->screen()->size().width() / 8, this->screen()->size().width() / 11);
-    this->move(QPoint(0, parent->height() * 7 / 16));
+    this->resize(parent->width()-((parent->parentWidget()->width() - (this->screen()->size().width() * 7 / 40)) / 60), parent->height() * 6 / 10);
+    this->move(QPoint(0, 0));
 }
 
 ChatBox::~ChatBox() {};
 
-void ChatBox::speak(QString abcd, QColor color, bool workOrPersonal)
+void ChatBox::speak(QString abcd,int pixelSize, QColor color, bool workOrPersonal)
 {
-    chat = new Chat(this, abcd, color, workOrPersonal);
+    chat = new Chat(this, abcd, pixelSize, color, workOrPersonal);
     chat->show();
     QTimer* pTimer = new QTimer(this);
     pTimer->setSingleShot(true);
@@ -33,19 +33,25 @@ void ChatBox::silence() {
     delete chat;
 }
 
-Chat::Chat(QFrame* parent, QString abcd, QColor color, bool workOrPersonal) {
+Chat::Chat(QFrame* parent, QString abcd, int pixelSize, QColor color, bool workOrPersonal) {
+    int lineNumber;
     this->setParent(parent);
-    this->resize(parent->width(), parent->height());
-    this->move(QPoint(0, 0));
     if (workOrPersonal==true) {
         ABCD = QString("下一个任务:\n「");
         ABCD.append(abcd);
         ABCD.append("」\n马上就要开始啦!\n请做好准备吧！");
+        lineNumber = (abcd.length()*pixelSize)/(parent->width() - screen()->size().width() / 35) + 4;
     }
     else {
-        ABCD = abcd;
+        ABCD.append("  ");
+        ABCD.append(abcd);
+        lineNumber = (abcd.length() * pixelSize) / (parent->width() - screen()->size().width() / 35) + 1;
     }
-    COLOR = color;
+    COLOR = color;  
+    PIXELSIZE = pixelSize;
+    this->resize(parent->width(), screen()->size().width() / 35 + lineNumber * pixelSize / 4 * 5 + screen()->size().width() / 40 - screen()->size().width() / 100);
+    this->move(QPoint(0, parent->height()-(screen()->size().width() / 35 + lineNumber * pixelSize / 4 * 5 + screen()->size().width() / 40 - screen()->size().width() / 100)));
+    /*this->setStyleSheet("background:red");*/
 }
 
 Chat::~Chat() {};
@@ -58,22 +64,22 @@ void Chat::paintEvent(QPaintEvent*)
     QBrush brush(COLOR, Qt::SolidPattern);
     painter.setBrush(brush);
     painter.setPen(pen);
-    QRectF rect(10, 10, this->width() - 20, this->height() - 60);
-    QRectF rectT(20, 20, this->width() - 30, this->height() - 80);
-    painter.drawRoundedRect(rect, 20, 20);
+    QRectF rect(screen()->size().width() / 100, screen()->size().width() / 100, this->width() - screen()->size().width() / 50, this->height() - screen()->size().width() / 40 - screen()->size().width() / 100);
+    QRectF rectT(screen()->size().width() / 70, screen()->size().width() / 70, this->width() - screen()->size().width() / 35, this->height() - screen()->size().width() / 40 - screen()->size().width() / 35 + screen()->size().width() / 100);
+    painter.drawRoundedRect(rect, screen()->size().width() / 100, screen()->size().width() / 100);
     QPointF points[3];
     QLine line;
     if (mainWindow->LorR) {
-        points[0] = QPointF(60, this->height() - 50);
-        points[1] = QPointF(110, this->height() - 50);
-        points[2] = QPointF(50, this->height() - 10);
-        line = QLine(QPoint(107, this->height() - 50), QPoint(61, this->height() - 50));
+        points[0] = QPointF(screen()->size().width() / 100 * 5, this->height() - screen()->size().width() / 40);
+        points[1] = QPointF(screen()->size().width() / 100 * 3, this->height() - screen()->size().width() / 100);
+        points[2] = QPointF(screen()->size().width() / 100 * 4, this->height() - screen()->size().width() / 40);
+        line = QLine(QPoint(screen()->size().width() / 100 * 5 - 3, this->height() - screen()->size().width() / 40), QPoint(screen()->size().width() / 100 * 4 + 2, this->height() - screen()->size().width() / 40));
     }
     else {
-        points[0] = QPointF(this->width() - 50, this->height() - 50);
-        points[1] = QPointF(this->width() - 100, this->height() - 50);
-        points[2] = QPointF(this->width() - 30, this->height() - 10);
-        line = QLine(QPoint(this->width() - 97, this->height() - 50), QPoint(this->width() - 51, this->height() - 50));
+        points[0] = QPointF(this->width() - screen()->size().width() / 100 * 5, this->height() - screen()->size().width() / 40);
+        points[1] = QPointF(this->width() - screen()->size().width() / 100 * 3, this->height() - screen()->size().width() / 100);
+        points[2] = QPointF(this->width() - screen()->size().width() / 100 * 4, this->height() - screen()->size().width() / 40);
+        line = QLine(QPoint(this->width() - screen()->size().width() / 100 * 5 + 3, this->height() - screen()->size().width() / 40), QPoint(this->width() - screen()->size().width() / 100 * 4 - 2, this->height() - screen()->size().width() / 40));
     }
     painter.drawPolygon(points, 3);
     pen.setColor(COLOR);
@@ -82,9 +88,10 @@ void Chat::paintEvent(QPaintEvent*)
     pen.setColor(Qt::black);
     painter.setPen(pen);
     QFont font;
-    font.setFamily("Microsoft YaHei");
-    font.setPointSize(10);
+    font.setFamily("Smiley Sans");
+    font.setPixelSize(PIXELSIZE);
     font.setLetterSpacing(QFont::AbsoluteSpacing, 2);
+
     painter.setFont(font);
     painter.drawText(rectT, Qt::TextWordWrap, ABCD);
 }

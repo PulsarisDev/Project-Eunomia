@@ -25,13 +25,13 @@ EunomiaMainWindow::EunomiaMainWindow(QWidget *parent)
         qDebug() << event.getName() << temp;
         });
     connect(this, &EunomiaMainWindow::letPetSpeak, petAndEdge->chatBox, &ChatBox::speak);*/
-    connect(mainBg, &MainBackground::upcomingEvent, this, [&](Event event) {
-        QColor temp("#FFFFFF");
-        if (event.isColorValid()) temp = event.getColor();
-        petAndEdge->chatBox->speak(event.getName(), temp);
-        qDebug() << event.getName() << temp;
-        });
-    petAndEdge->chatBox->speak(QString("本次开机用时不知道，超过了全球101%的用户"), Qt::white, false);
+    //connect(mainBg, &MainBackground::upcomingEvent, this, [&](Event event) {
+    //    QColor temp("#FFFFFF");
+    //    if (event.isColorValid()) temp = event.getColor();
+    //    petAndEdge->chatBox->speak(event.getName(), temp);  
+    //    qDebug() << event.getName() << temp;
+    //    });
+    petAndEdge->chatBox->speak(QString("本次开机用时不知道 ，超过了全球101%的用户"),15, Qt::white, false);
 }
 
 EunomiaMainWindow::~EunomiaMainWindow()
@@ -152,25 +152,20 @@ void EunomiaMainWindow::moveMainWindow() {
     QPropertyAnimation* animation3 = new QPropertyAnimation(petAndEdge, "geometry");
     QPropertyAnimation* animation4 = new QPropertyAnimation(petAndEdge->deskPet, "geometry");
     QPropertyAnimation* animation5 = new QPropertyAnimation(petAndEdge->edge, "geometry");
-    QPropertyAnimation* animation6 = new QPropertyAnimation(petAndEdge->chatBox, "geometry");
     animationGroup1->addAnimation(animation1);
     animationGroup1->addAnimation(animation2);
     animationGroup1->addAnimation(animation3);
     animationGroup1->addAnimation(animation4);
     animationGroup1->addAnimation(animation5);
-    animationGroup1->addAnimation(animation6);
     animation1->setStartValue(QRect(this->x(), this->y(), this->width(), this->height()));
     animation2->setStartValue(QRect(mainBg->x(), mainBg->y(), mainBg->width(), mainBg->height()));
     animation3->setStartValue(QRect(petAndEdge->x(), petAndEdge->y(), petAndEdge->width(), petAndEdge->height()));
     animation4->setStartValue(QRect(petAndEdge->deskPet->x(), petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
     animation5->setStartValue(QRect(petAndEdge->edge->x(), petAndEdge->edge->y(), petAndEdge->edge->width(), petAndEdge->edge->height()));
-    animation6->setStartValue(QRect(petAndEdge->chatBox->x(), petAndEdge->chatBox->y(), petAndEdge->chatBox->width(), petAndEdge->chatBox->height()));
-    animation1->setDuration(250);
     animation2->setDuration(150);
     animation3->setDuration(80);
     animation4->setDuration(60);
     animation5->setDuration(100);
-    animation6->setDuration(10);
     if (ifHide) {
         if (!LorR) {
             animation1->setEndValue(QRect(availableRect.x(), this->y(), this->width(), this->height()));
@@ -178,7 +173,6 @@ void EunomiaMainWindow::moveMainWindow() {
             animation3->setEndValue(QRect(mainBg->width(), petAndEdge->y(), petAndEdge->width(), petAndEdge->height()));
             animation4->setEndValue(QRect(0, petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
             animation5->setEndValue(QRect(0, petAndEdge->edge->y(), petAndEdge->edge->width(), petAndEdge->edge->height()));
-            animation6->setEndValue(QRect(petAndEdge->deskPet->width(), petAndEdge->chatBox->y(), petAndEdge->chatBox->width(), petAndEdge->chatBox->height()));
             petAndEdge->deskPet->setStyleSheet("border-image:url(sider/side-avatar-left-smile-0.png)");
             petAndEdge->edge->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.35),stop : 1  rgba(0, 0, 0, 0)); ");
             LorR = true;
@@ -187,9 +181,8 @@ void EunomiaMainWindow::moveMainWindow() {
             animation1->setEndValue(QRect(availableRect.width() - this->width() + availableRect.x(), this->y(), this->width(), this->height()));
             animation2->setEndValue(QRect(petAndEdge->width(), mainBg->y(), mainBg->width(), mainBg->height()));
             animation3->setEndValue(QRect(0, petAndEdge->y(), petAndEdge->width(), petAndEdge->height()));
-            animation4->setEndValue(QRect(petAndEdge->chatBox->width(), petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
-            animation5->setEndValue(QRect(petAndEdge->width() - petAndEdge->edge->width(), petAndEdge->edge->y(), petAndEdge->edge->width(), petAndEdge->edge->height()));
-            animation6->setEndValue(QRect(0, petAndEdge->chatBox->y(), petAndEdge->chatBox->width(), petAndEdge->chatBox->height()));
+            animation4->setEndValue(QRect(petAndEdge->width()-petAndEdge->deskPet->width(), petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
+            animation5->setEndValue(QRect(petAndEdge->width() - petAndEdge->edge->width(), petAndEdge->edge->y(), petAndEdge->edge->width(), petAndEdge->edge->height()));        
             petAndEdge->deskPet->setStyleSheet("border-image:url(sider/side-avatar-right-smile-0.png)");
             petAndEdge->edge->setStyleSheet("background-color:qlineargradient(x1:1 , y1:0 , x2:0 , y2:0,stop:0 rgba(0, 0, 0, 0.35),stop : 1  rgba(0, 0, 0, 0)); ");
             LorR = false;
@@ -203,7 +196,6 @@ void EunomiaMainWindow::moveMainWindow() {
             animation3->setEndValue(QRect(mainBg->width(), petAndEdge->y(), petAndEdge->width(), petAndEdge->height()));
             animation4->setEndValue(QRect(0, petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
             animation5->setEndValue(QRect(0 - petAndEdge->edge->width(), petAndEdge->edge->y(), petAndEdge->edge->width(), petAndEdge->edge->height()));
-            animation6->setEndValue(QRect(petAndEdge->deskPet->width(), petAndEdge->chatBox->y(), petAndEdge->chatBox->width(), petAndEdge->chatBox->height()));
             petAndEdge->deskPet->setStyleSheet("border-image:url(sider/side-avatar-left-smile-0.png)");
             petAndEdge->edge->setStyleSheet("background-color:qlineargradient(x1:0 , y1:0 , x2:1 , y2:0,stop:0 rgba(0, 0, 0, 0.35),stop : 1  rgba(0, 0, 0, 0)); ");
             LorR = true;
@@ -212,9 +204,8 @@ void EunomiaMainWindow::moveMainWindow() {
             animation1->setEndValue(QRect(availableRect.width() - petAndEdge->width() + availableRect.x(), this->y(), this->width(), this->height()));
             animation2->setEndValue(QRect(petAndEdge->width(), mainBg->y(), mainBg->width(), mainBg->height()));
             animation3->setEndValue(QRect(0, petAndEdge->y(), petAndEdge->width(), petAndEdge->height()));
-            animation4->setEndValue(QRect(petAndEdge->chatBox->width(), petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
+            animation4->setEndValue(QRect(petAndEdge->width() - petAndEdge->deskPet->width(), petAndEdge->deskPet->y(), petAndEdge->deskPet->width(), petAndEdge->deskPet->height()));
             animation5->setEndValue(QRect(petAndEdge->width() - petAndEdge->edge->width(), petAndEdge->edge->y(), petAndEdge->edge->width(), petAndEdge->edge->height()));
-            animation6->setEndValue(QRect(0, petAndEdge->chatBox->y(), petAndEdge->chatBox->width(), petAndEdge->chatBox->height()));
             petAndEdge->deskPet->setStyleSheet("border-image:url(sider/side-avatar-right-smile-0.png)");
             petAndEdge->edge->setStyleSheet("background-color:qlineargradient(x1:1 , y1:0 , x2:0 , y2:0,stop:0 rgba(0, 0, 0, 0.35),stop : 1  rgba(0, 0, 0, 0)); ");
             LorR = false;
