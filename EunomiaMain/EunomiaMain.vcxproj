@@ -90,6 +90,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\Window\TimePicker.cpp" />
     <ClCompile Include="DeskPet.cpp" />
     <ClCompile Include="tray.cpp" />
     <QtMoc Include="EunomiaMainWindow.h" />
@@ -119,6 +120,7 @@
   <ItemGroup>
     <ClInclude Include="..\EunomiaUtils\EunomiaUtils.h" />
     <QtMoc Include="DeskPet.h" />
+    <QtMoc Include="..\Window\TimePicker.h" />
     <ClInclude Include="resource.h" />
     <QtMoc Include="tray.h" />
     <QtMoc Include="..\Window\SmallWidgets.h" />

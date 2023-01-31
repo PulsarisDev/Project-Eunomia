@@ -9,18 +9,19 @@ class EditWidget : public QFrame
 {
     Q_OBJECT
 private:
-    /*两个文本框*/
+
     bool isNew = false;
     Event event;
-    QLineEdit* title_edit;
+    QLineEdit* title_edit;//两个文本框
     ColorSelecter* colorSelector;
+    TimeActor* time_act1, * time_act2;//时间显示和时间选择
     QTextEdit* content_edit;
     QLabel* timeConnect;
-    TimeEditer* time_from, * time_to;//时间编辑组件
     PushButton* addEvent;           //添加事件
     PushButton* cancelEvent;        //取消保存按钮
     PushButton* deleteEvent;        //删除事件按钮
     PushButton* saveEvent;
+    QLabel* time_text;  //起止label
 public:
     explicit EditWidget(QFrame* parent);//构造函数
     void update_view(); //刷新内容

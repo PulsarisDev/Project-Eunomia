@@ -9,31 +9,29 @@ EditWidget::EditWidget(QFrame* parent)
 {
     setParent(parent);
     resize(parent->width() / 3, parent->height() / 10 * 9);
-    move(parent->width() / 3 * 2, parent->height()/10);
+    move(parent->width() / 3 * 2, parent->height() / 10);
     setStyleSheet("background-color:" + EunomiaSettings::THEME_CONTENT.value("light").toObject().value("tint").toString() + ";border-radius:0px");
     //事件名称
     title_edit = new QLineEdit(this);
-    title_edit->setGeometry(0, 0, width() * 4 / 5, height() / 10);//设定位置和大小
-    title_edit->setStyleSheet("border-bottom:1px solid black;");
-    title_edit->setFont(QFont("微软雅黑", width() * 72 / 96 / 20));
+    title_edit->setGeometry(width() / 30, height() / 50, width() * 28 / 30, height() / 10);//设定位置和大小
+    title_edit->setStyleSheet("border:1.5px solid black;");
+    title_edit->setFont(QFont("微软雅黑", width() * 72 / 96 / 16));
     //选择颜色组件
     colorSelector = new ColorSelecter(this);
     //事件详情
     content_edit = new QTextEdit(this);
-    content_edit->setGeometry(0, height()/ 20 * 3, width(), height() / 5 * 4);
-    content_edit->setFont(QFont("微软雅黑", width() * 72 / 96 / 16));
-    content_edit->setStyleSheet("border-top:1px solid black;");
-    /*文字“至”*/
-    timeConnect = new QLabel(this);
-    timeConnect->setGeometry(width() * 0.45, height() / 10, width()/10, height() / 20);
-    timeConnect->setAlignment(Qt::AlignCenter);
-    timeConnect->setFont(QFont("微软雅黑", width() * 72 / 96 / 20));
-    timeConnect->setText("至");
-    /*两个时间选择框*/
-    time_from = new TimeEditer(this);//创建
-    time_from->setGeometry(0, height() / 10, width() * 0.45, height() / 20);
-    time_to = new TimeEditer(this);
-    time_to->setGeometry(width() * 0.55, height() / 10, width() * 0.45, height() / 20);
+    content_edit->setGeometry(width() / 30, height() * 12 / 30 + 10, width() * 28 / 30, height() * 7 / 14);
+    content_edit->setFont(QFont("微软雅黑", width() * 72 / 96 / 20));
+    content_edit->setStyleSheet("border:1.5px solid black;");
+    /*时间框（包括选择）和label*/
+    time_text = new QLabel(this);
+    time_text->setFont(QFont("微软雅黑", width() * 72 / 96 / 20));
+    time_text->setText("至");
+    time_text->move(width() * 14 / 30, height() / 4 + 25);//凑合
+    time_act1 = new TimeActor(this);
+    time_act1->setGeometry(width() / 30, height() / 4.5 + 25, width() * 2 / 5, height() / 7);//凑合
+    time_act2 = new TimeActor(this);
+    time_act2->setGeometry(width() * 18 / 30, height() / 4.5 + 25, width() * 2 / 5, height() / 7);//凑合
     //功能按钮
     deleteEvent = new PushButton("../Window/icons/删除.png", this, height() / 30, height() / 30, "删除任务");
     deleteEvent->move(10, height() / 30 * 29);
@@ -57,7 +55,7 @@ EditWidget::EditWidget(QFrame* parent)
         if (isNew) update_view();
         else {
             EventDBHandler handler;
-            if (handler.connect("event.db")) {
+            if (handler.connect("../EunomiaMain/events.db")) {
                 updateByEvent(handler.readEventByID(event.getID()));
                 handler.disconnect();
             }
@@ -65,7 +63,7 @@ EditWidget::EditWidget(QFrame* parent)
         }
         add_mode();
         });
-        //删除事件按钮
+    //删除事件按钮
     connect(deleteEvent, &PushButton::clicked, this, [&]() {
         //连接到数据库
         EventDBHandler handle;
@@ -86,27 +84,29 @@ EditWidget::EditWidget(QFrame* parent)
 void EditWidget::add_mode() {
     title_edit->hide();
     colorSelector->hide();
+    colorSelector->hidelabels();
     content_edit->hide();
-    time_from->hide();
-    time_to->hide();
-    timeConnect->hide();
     addEvent->show();
     cancelEvent->hide();
     deleteEvent->hide();
     saveEvent->hide();
+    time_act1->hide();
+    time_act2->hide();
+    time_text->hide();
 }
 
 //显示编辑界面
 void EditWidget::show_edit_view(bool isNew) {
     title_edit->show();
     colorSelector->show();
+    colorSelector->showlabels();
     content_edit->show();
-    time_from->show();
-    time_to->show();
-    timeConnect->show();
     addEvent->hide();
     saveEvent->show();
     cancelEvent->show();
+    time_act1->show();
+    time_act2->show();
+    time_text->show();
     if (!isNew) deleteEvent->show();
 }
 
@@ -117,9 +117,6 @@ void EditWidget::update_view() {
     content_edit->clear();
     title_edit->setPlaceholderText("待办项...");
     content_edit->setPlaceholderText("详情...");
-    //设置默认时间为当前时间
-    time_from->setDateTime(QDateTime::currentDateTime());
-    time_to->setDateTime(QDateTime::currentDateTime());
     show_edit_view(isNew);
 }
 
@@ -127,25 +124,23 @@ void EditWidget::update_view() {
 void EditWidget::updateByEvent(Event e) {
     event = e;
     isNew = false;
+    int i = 0;
     title_edit->setText(e.getName());
     content_edit->setText(e.getDiscription());
-    time_from->setDateTime(e.getBeginTime());
-    time_to->setDateTime(e.getEndTime());
-    for (int i = 0; i < colorSelector->count(); i++) {
-        if (e.getColor() != colorSelector->currentData().value<QColor>())
-            colorSelector->setCurrentIndex(i + 1);
-        else break;
-    }
+    for (i = 0; i < 5 && e.getColor() != colorSelector->getColor(colorSelector->value()); i++);
+    colorSelector->setValue(i);
     show_edit_view(isNew);
 }
+
+
 
 //保存事件
 void EditWidget::save_event() {
     event.setName(title_edit->text());
     event.setDiscription(content_edit->toPlainText());
-    event.setBeginTime(QDateTime::fromString(time_from->dateTime().toString("yyyy/MM/dd/hh/mm")+"/00", "yyyy/MM/dd/hh/mm/ss"));
-    event.setEndTime(QDateTime::fromString(time_to->dateTime().toString("yyyy/MM/dd/hh/mm") + "/00", "yyyy/MM/dd/hh/mm/ss"));
-    event.setColor(colorSelector->currentData().value<QColor>());
+    event.setBeginTime(time_act1->getActorTime());
+    event.setEndTime(time_act2->getActorTime());
+    event.setColor(colorSelector->getColor(colorSelector->value()));
     //连接到数据库
     EventDBHandler handle;
     if (handle.connect("../EunomiaMain/events.db")) {
@@ -195,7 +190,7 @@ void EditWidget::save_event() {
                 }
             }
             else {
-                if (!handle.modifyEvent(event.getID(),event))
+                if (!handle.modifyEvent(event.getID(), event))
                     QMessageBox::critical(this, "修改失败", "出现未知错误！", "反馈");
             }
             emit events_changed(QDate::fromString(event.getBeginTime().toString("yyyy/MM/dd"), "yyyy/MM/dd"));

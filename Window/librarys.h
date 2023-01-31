@@ -18,8 +18,16 @@
 #include <qcalendarwidget.h>
 #include <qtextedit.h>
 #include <qlineedit.h>
+#include <QPainter>
 #include <qmessagebox.h>
+#include <QMouseEvent>
+#include <QPainter>
+#include <QPropertyAnimation>
+#include <QTimer>
+#include <QDateTime>
+
 #include "../Window/SmallWidgets.h"
+#include "../Window/TimePicker.h"
 
 #include <qjsondocument.h>
 #include <qjsonobject.h>

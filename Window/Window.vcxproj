@@ -85,6 +85,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <QtMoc Include="TimePicker.h" />
     <QtRcc Include="Window.qrc" />
     <QtMoc Include="ContentWindow.h" />
     <QtMoc Include="Edit.h" />
@@ -98,6 +99,7 @@
     <ClCompile Include="EunomiaUtils.cpp" />
     <ClCompile Include="SmallWidgets.cpp" />
     <ClCompile Include="Table.cpp" />
+    <ClCompile Include="TimePicker.cpp" />
     <ClCompile Include="Window.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>

@@ -36,14 +36,14 @@ public:
     Event event; //保存事件用于传送给编辑窗口
     //构造函数
     explicit EventButton(QWidget* parent, Event e, QTime begin, QTime end);
-    static QList<EventButton*> EventButton::show_events(QWidget* parent, QList<Event> events, QDate firstDayOfWeek);   //展示一周内的所有事件
+    static QList<EventButton*> show_events(QWidget* parent, QList<Event> events, QDate firstDayOfWeek);   //展示一周内的所有事件
 signals:
     void this_event(Event event);
 private:
     QPushButton* btn;
 };
 //窗口左半部分顶部年份显示部件
-class YearBox:public QSpinBox
+class YearBox :public QSpinBox
 {
 public:
     explicit YearBox(QWidget* parent);
@@ -52,7 +52,7 @@ private:
     void leaveEvent(QEvent*);
 };
 //窗口左半部分顶部月份显示部件
-class MonthBox:public QComboBox
+class MonthBox :public QComboBox
 {
 public:
     explicit MonthBox(QWidget* parent);
@@ -62,18 +62,21 @@ private:
     void leaveEvent(QEvent*);
 };
 //窗口右半部分颜色选择部件
-class ColorSelecter :public QComboBox
+class ColorSelecter :public QSlider
 {
 public:
     explicit ColorSelecter(QWidget* parent);
+    QColor getColor(int index);
+    void showlabels();
+    void hidelabels();
 private:
     QList<QColor> colors = { QColor(171, 71, 188), QColor(66, 165, 245), QColor(156, 204, 101),QColor(255, 238, 88),QColor(255, 112, 67) };
-    QStringList names = { "紫色", "蓝色", "绿色" ,"黄色" ,"橙色" };
-    void enterEvent(QEnterEvent*);
-    void leaveEvent(QEvent*);
+    QLabel* ticks[5];
+    QLabel* texts[2];
 };
+
 //窗口右半部分时间编辑部件
-class TimeEditer:public QDateTimeEdit
+class TimeEditer :public QDateTimeEdit
 {
 public:
     explicit TimeEditer(QWidget* parent);

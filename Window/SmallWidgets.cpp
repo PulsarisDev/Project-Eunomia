@@ -200,25 +200,68 @@ void MonthBox::leaveEvent(QEvent*) {
 }
 //颜色选择部件
 ColorSelecter::ColorSelecter(QWidget* parent) {
-    setParent(parent);
-    setFont(QFont("微软雅黑", parent->width() * 72 / 96 / 25));
-    setGeometry(parent->width() * 4 / 5, 0, parent->width() / 5, parent->height() / 10);
-    setObjectName("ColorSelecter");
-    setStyleSheet("#ColorSelecter{border-bottom:1px solid black;}#ColorSelecter::drop-down{border:none;}");
-    QPixmap colorPic(width(), height());
-    for (int i = 0; i < names.size();i++) {
-        colorPic.fill(colors[i]);
-        addItem(colorPic, names[i], colors[i]);
+    //刻度
+    for (int i = 0; i < 5; i++) {
+        ticks[i] = new QLabel(parent);
+        ticks[i]->setText(QString::number(i));
+        ticks[i]->setFont(QFont("微软雅黑", parent->width() * 72 / 96 / 22));
+        ticks[i]->move(parent->width() / 30 + 4 + (parent->width() * 28 / 30 - 15) / 4 * i, parent->height() * 16 / 100 + 1 + 25);//凑合
+        ticks[i]->hide();
     }
-    setCurrentIndex(0);
+    //配字
+    for (int i = 0; i < 2; i++) {
+        texts[i] = new QLabel(parent);
+        texts[i]->setFont(QFont("微软雅黑", parent->width() * 72 / 96 / 22));
+        texts[i]->hide();
+    }
+    texts[0]->setText("稀松平常");
+    texts[1]->setText("人生大事");
+    texts[0]->move(parent->width() * 72 / 96 / 22, parent->height() * 17 / 100 + parent->width() * 72 / 96 / 22 + 25);//凑合
+    texts[1]->move(parent->width() - 6 * parent->width() * 72 / 96 / 22, parent->height() * 17 / 100 + parent->width() * 72 / 96 / 22 + 25);//凑合
+
+    //滑动条本体
+    setParent(parent);
+    setObjectName("ColorSelecter");//属性设置
+    setRange(0, 4);
+    setSingleStep(1);
+    setPageStep(1);
+    setValue(0);
+    setTickPosition(QSlider::TicksBelow);
+    setOrientation(Qt::Horizontal);//外观设置
+    setGeometry(parent->width() / 30, parent->height() * 6 / 50 + 25, parent->width() * 28 / 30, parent->height() / 20);//凑合
+    setStyleSheet("QSlider::handle:horizontal{\
+		border: 1.5px solid black;\
+		background:white;\
+		width: 20px;\
+		height: 20px;\
+		margin: -7px;\
+		}\
+	QSlider::groove:horizontal { \
+		background:qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #AB47BC, stop:0.25 #42A5F5, stop:0.5 #9CCC65,stop:0.75 #FFEE58, stop:1 #FF7A43);\
+		border: 1.5px solid black; \
+		height: 8px; \
+		left: 6px; \
+		right: 6px;}");
 }
-//重写鼠标进入离开事件实现按钮的显示与隐藏
-void ColorSelecter::enterEvent(QEnterEvent*) {
-    setStyleSheet("#ColorSelecter{border-bottom:1px solid black;}");
+//在颜色选择控件中，根据序号返回颜色
+QColor ColorSelecter::getColor(int index) {
+    return colors[index];
 }
-void ColorSelecter::leaveEvent(QEvent*) {
-    setStyleSheet("#ColorSelecter{border-bottom:1px solid black;}#ColorSelecter::drop-down{border:none;}");
+//显示颜色选择的相关label
+void ColorSelecter::showlabels() {
+    for (int i = 0; i < 5; i++) {
+        ticks[i]->show();
+        if (i < 2)  texts[i]->show();
+    }
 }
+//隐藏颜色选择的相关label
+void ColorSelecter::hidelabels() {
+    for (int i = 0; i < 5; i++) {
+        ticks[i]->hide();
+        if (i < 2)  texts[i]->hide();
+    }
+}
+
 //时间编辑部件
 TimeEditer::TimeEditer(QWidget* parent) {
     setParent(parent);

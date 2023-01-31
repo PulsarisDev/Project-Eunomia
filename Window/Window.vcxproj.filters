@@ -49,6 +49,9 @@
     <ClCompile Include="EunomiaUtils.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="TimePicker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="librarys.h">
@@ -72,6 +75,9 @@
       <Filter>Header Files</Filter>
     </QtMoc>
     <QtMoc Include="Edit.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="TimePicker.h">
       <Filter>Header Files</Filter>
     </QtMoc>
   </ItemGroup>
